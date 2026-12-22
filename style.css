@@ -32,7 +32,7 @@ header nav a:hover,header nav a:focus-visible{background:#ffffff1a;color:#fff}
 
 .hero{background:var(--deep);color:#f4f1e6;padding-top:28px;position:relative;isolation:isolate}
 /* Background photo: rice fields, Agnivorano Nord, Madagascar (CC0, Wikimedia Commons). Strong overlay keeps text and map legible. */
-.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:min(820px,100%);z-index:-1;background:linear-gradient(180deg,rgba(9,36,25,.62) 0%,rgba(9,36,25,.42) 45%,rgba(9,36,25,.7) 78%,var(--deep) 100%),url(../img/hero-rice.jpg) center 72%/cover no-repeat}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:min(820px,100%);z-index:-1;background:linear-gradient(180deg,rgba(9,36,25,.62) 0%,rgba(9,36,25,.42) 45%,rgba(9,36,25,.7) 78%,var(--deep) 100%),url(hero-rice.jpg) center 72%/cover no-repeat}
 .photocredit{font-size:11px;color:#cfe0d4b3;text-align:right;margin:6px 0 0}
 .photocredit a{color:inherit}
 .herotop{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:22px}
